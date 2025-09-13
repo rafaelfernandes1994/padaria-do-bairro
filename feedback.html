@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Contato Geral</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="./index.html">Início</a>
+    </nav>
+  </header>
+
+  <main>
+    <img width="100" src="images/logo.png" alt="Logo da empresa">
+
+    <h1>Formulário de Feedback</h1>
+
+    <form>
+      <!-- Campos de formulário -->
+      <fieldset>
+        <legend>Campos de Formulário</legend>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+        <br><br>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="servico">Produto/Serviço:</label>
+        <select id="servico" name="servico" required>
+          <option value="">Selecione</option>
+          <option value="paes">Pães Tradicionais</option>
+          <option value="doces">Doces e Bolos</option>
+          <option value="salgados">Salgados</option>
+          <option value="atendimento">Atendimento</option>
+          <option value="ambiente">Ambiente</option>
+          <option value="precos">Preços</option>
+        </select>
+      </fieldset>
+
+      <br>
+
+      <!-- Avaliação -->
+      <fieldset>
+        <legend>Avaliação Geral</legend>
+
+        <input type="radio" id="excelente" name="avaliacao" value="excelente" required>
+        <label for="excelente">Excelente</label><br>
+
+        <input type="radio" id="bom" name="avaliacao" value="bom">
+        <label for="bom">Bom</label><br>
+
+        <input type="radio" id="regular" name="avaliacao" value="regular">
+        <label for="regular">Regular</label><br>
+
+        <input type="radio" id="ruim" name="avaliacao" value="ruim">
+        <label for="ruim">Ruim</label>
+      </fieldset>
+
+      <br>
+
+      <!-- Comentários -->
+      <fieldset>
+        <legend>Comentários</legend>
+        <textarea id="comentarios" name="comentarios" placeholder="Escreva seus comentários aqui"></textarea>
+      </fieldset>
+
+      <br>
+
+      <!-- Autorizações -->
+      <fieldset>
+        <legend>Confirmações</legend>
+
+        <input type="checkbox" id="recomendacao" name="recomendacao">
+        <label for="recomendacao">Recomendaria para amigos?</label><br>
+
+        <input type="checkbox" id="publicacao" name="publicacao">
+        <label for="publicacao">Autoriza publicação do feedback?</label>
+      </fieldset>
+
+      <br>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+</body>
+</html>
